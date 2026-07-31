@@ -8,6 +8,7 @@ version = "0.1.0"
 description = "A production-minded authentication reference service built with FastAPI and PostgreSQL."
 readme = "README.md"
 requires-python = ">=3.12"
+license = "MIT"
 authors = [{ name = "Derek Nicholas Paris" }]
 dependencies = [
   "alembic>=1.14,<2",

@@ -4,6 +4,7 @@
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.116%2B-009688?logo=fastapi&logoColor=white)](https://fastapi.tiangolo.com/)
 [![PostgreSQL](https://img.shields.io/badge/PostgreSQL-17-4169E1?logo=postgresql&logoColor=white)](https://www.postgresql.org/)
 [![CI](https://github.com/druid1west/Public-Secure-Auth-Lab/actions/workflows/ci.yml/badge.svg)](https://github.com/druid1west/Public-Secure-Auth-Lab/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
 > A small, security-focused authentication backend that shows the engineering decisions behind login—not just a collection of endpoints.
 
@@ -228,8 +229,8 @@ AI tools helped accelerate scaffolding, documentation, test-case generation, and
 
 A Node.js/TypeScript version is a useful next step for comparing the same protocol and threat model across ecosystems. It should reproduce the security contract—not merely duplicate endpoint names—so that rotation, replay detection, one-time-token handling, cookie behavior, and negative tests stay equivalent.
 
-## Ownership and use
+## License
 
 Created by **Derek Nicholas Paris** as a public engineering portfolio project.
 
-No license is currently granted with this repository. The source is public for review, discussion, and portfolio demonstration; public visibility alone does not grant permission to copy, modify, or redistribute it.
+This project is available under the [MIT License](LICENSE). It may be used, copied, modified, and distributed subject to the license terms and preservation of the copyright and permission notice.
