@@ -225,9 +225,9 @@ More detail is in [Architecture](docs/architecture.md), [Threat model](docs/thre
 
 AI tools helped accelerate scaffolding, documentation, test-case generation, and review. The design remains deliberately inspectable: security claims are tied to source code and executable tests rather than being accepted from generated output. See [AI-assisted development notes](AI_ASSISTED_DEVELOPMENT.md).
 
-## Future companion implementation
+## Node.js companion implementation
 
-A Node.js/TypeScript version is a useful next step for comparing the same protocol and threat model across ecosystems. It should reproduce the security contract—not merely duplicate endpoint names—so that rotation, replay detection, one-time-token handling, cookie behavior, and negative tests stay equivalent.
+[Public Secure Auth Lab Node](https://github.com/druid1west/Public-Secure-Auth-Lab-Node) implements the same protocol and threat model with TypeScript, Express, PostgreSQL, Zod, JOSE, Vitest, and Supertest. The pair demonstrates that rotation, replay detection, one-time-token handling, cookie behavior, and negative security tests are architectural decisions rather than framework-specific tricks.
 
 ## License
 
